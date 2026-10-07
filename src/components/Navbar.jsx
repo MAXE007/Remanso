@@ -15,16 +15,19 @@ export default function Navbar() {
       <div className="relative flex items-stretch h-20">
         <div className="relative bg-rio pl-6 pr-10 flex items-center rounded-br-[2.5rem]">
           <Link to="/" className="font-display text-lg whitespace-nowrap">
-            Valle Grande
+            Remanso
           </Link>
         </div>
 
-        <div className="hidden md:flex flex-1 items-center justify-end gap-10 px-10 text-sm tracking-wide uppercase">
+        <div className="hidden md:flex flex-1 items-center justify-center gap-10 text-sm tracking-wide uppercase">
           {LINKS.map((link) => (
             <NavLink key={link.to} to={link.to} className={({ isActive }) => `hover:text-rio transition-colors ${isActive ? "text-rio" : ""}`}>
               {link.label}
             </NavLink>
           ))}
+        </div>
+
+        <div className="hidden md:flex items-center pr-10">
           <Link to="/reservar" className="bg-roca text-espuma px-5 py-2.5 rounded-sm normal-case tracking-normal hover:bg-roca/90 transition-colors">
             Reservar
           </Link>

@@ -1,14 +1,7 @@
 export default function Hero() {
   return (
     <section id="inicio" className="relative h-[calc(100dvh-5rem)] min-h-[420px] flex items-end overflow-hidden bg-roca/20">
-      {/* Reemplazar este comentario por la foto o el video real cuando lleguen:
-      <img src="/hero.jpg" alt="Bajando el Atuel en gomón" className="absolute inset-0 w-full h-full object-cover" />
-
-      o para video:
-      <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover">
-        <source src="/hero.mp4" type="video/mp4" />
-      </video>
-      */}
+      <img src="/img/hero.jpg" alt="Bajando el Atuel en gomón" className="absolute inset-0 w-full h-full object-cover" />
 
       <div className="absolute inset-0 bg-gradient-to-t from-noche/85 via-noche/20 to-transparent" />
 

@@ -4,6 +4,9 @@ const PREGUNTAS = [
   { pregunta: "¿Hay que saber nadar?", respuesta: "Completá acá la respuesta real." },
   { pregunta: "¿Qué llevo puesto?", respuesta: "Completá acá la respuesta real." },
   { pregunta: "¿Hasta qué edad pueden participar?", respuesta: "Completá acá la respuesta real." },
+  { pregunta: "¿Hay que saber nadar?", respuesta: "Completá acá la respuesta real." },
+  { pregunta: "¿Qué llevo puesto?", respuesta: "Completá acá la respuesta real." },
+  { pregunta: "¿Hasta qué edad pueden participar?", respuesta: "Completá acá la respuesta real." },
 ];
 
 export default function Faq() {

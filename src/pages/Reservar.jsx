@@ -26,7 +26,7 @@ export default function Reservar() {
     setError("");
 
     const mensaje =
-      `¡Hola! Quiero reservar un gomón para bajar el Atuel en Valle Grande 🚣\n\n` +
+      `¡Hola! Quiero reservar un gomón para bajar el Atuel en Valle Grande \n\n` +
       `Nombre: ${form.nombre}\nTeléfono: ${form.telefono}\nFecha: ${form.fecha}\nHorario: ${form.horario}\nPersonas: ${form.personas}\n` +
       (form.comentario ? `Comentario: ${form.comentario}\n` : "") +
       `\nQuedo atento/a para confirmar y coordinar el pago.`;
