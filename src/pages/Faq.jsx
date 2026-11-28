@@ -1,12 +1,12 @@
 import { useState } from "react";
 
 const PREGUNTAS = [
-  { pregunta: "¿Hay que saber nadar?", respuesta: "Completá acá la respuesta real." },
-  { pregunta: "¿Qué llevo puesto?", respuesta: "Completá acá la respuesta real." },
-  { pregunta: "¿Hasta qué edad pueden participar?", respuesta: "Completá acá la respuesta real." },
-  { pregunta: "¿Hay que saber nadar?", respuesta: "Completá acá la respuesta real." },
-  { pregunta: "¿Qué llevo puesto?", respuesta: "Completá acá la respuesta real." },
-  { pregunta: "¿Hasta qué edad pueden participar?", respuesta: "Completá acá la respuesta real." },
+  { pregunta: "¿Hay que saber nadar?", respuesta: "No es necesario saber nadar para participar en nuestras salidas de rafting." },
+  { pregunta: "¿Qué llevo puesto?", respuesta: "Llevá ropa cómoda." },
+  { pregunta: "¿Cuanto dura la actividad?", respuesta: "Aproximadamente 1:45 horas." },
+  { pregunta: "¿Que dificultad tiene la actividad?", respuesta: "La actividad tiene un nivel de dificultad moderado ya que es un río de clase 2." },
+  { pregunta: "¿Qué medios de pago aceptan?", respuesta: "Aceptamos efectivo y transferencias bancarias." },
+  { pregunta: "¿Cuentan con estacionamiento para vehículos?", respuesta: "Sí, contamos con estacionamiento para vehículos." },
 ];
 
 export default function Faq() {
