@@ -15,7 +15,7 @@ export default function Navbar() {
       <div className="relative flex items-stretch h-20">
         <div className="relative bg-rio pl-6 pr-10 flex items-center rounded-br-[2.5rem]">
           <Link to="/" className="font-display text-lg whitespace-nowrap">
-            Remanso
+            <img src="/img/logo.png" alt="Remanso" className="h-[4.5rem] w-[4.5rem] object-contain" />
           </Link>
         </div>
 

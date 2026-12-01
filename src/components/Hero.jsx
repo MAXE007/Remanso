@@ -8,12 +8,10 @@ export default function Hero() {
       <div className="relative z-10 max-w-3xl mx-auto w-full px-6 pb-16 text-espuma">
         <p className="text-sm uppercase tracking-wide text-espuma/80 mb-3">Valle Grande · Río Atuel · San Rafael</p>
         <h1 className="font-display text-5xl md:text-7xl font-semibold leading-[0.95]">
-          Recorré el Atuel
-          <br />
-          en balsa.
+          Viví rafting con ReManso
         </h1>
         <p className="mt-6 text-lg max-w-md text-espuma/90">
-          Salidas de rafting cada hora en Valle Grande. Reservá tu lugar y coordinamos todo por WhatsApp.
+          Todo río tiene su ReManso, pero la aventura comienza cuando lo dejas atrás
         </p>
       </div>
     </section>
