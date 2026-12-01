@@ -1,10 +1,12 @@
 import { Link } from "react-router-dom";
 import Hero from "../components/Hero";
+import QuienesSomos from "../components/QuienesSomos";
 
 export default function Home() {
   return (
     <>
       <Hero />
+      <QuienesSomos />
 
       <section className="max-w-3xl mx-auto px-6 py-16">
         <div className="grid grid-cols-3 gap-3">
