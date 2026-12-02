@@ -19,7 +19,7 @@ export default function Home() {
 
       <section className="max-w-3xl mx-auto px-6 pb-20 text-center">
         <Link to="/reservar" className="inline-block bg-roca text-espuma px-8 py-4 rounded-sm font-medium hover:bg-roca/90 transition-colors">
-          Reservar mi gomón
+          Reservar mi balsa
         </Link>
       </section>
     </>
