@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const FOTOS = ["/img/DSC_4858.JPG", "/img/DSC_4859.JPG", "/img/DSC_4860.JPG"];
+const FOTOS = ["/img/hero-1.JPG", "/img/hero-2.JPG", "/img/hero-3.JPG"];
 const INTERVALO_MS = 5000;
 
 export default function Hero() {

@@ -2,9 +2,9 @@ import { useRef } from "react";
 
 const FOTOS = [
   "/img/DSC_4857.JPG",
-  "/img/DSC_4865.JPG",
-  "/img/DSC_4870.JPG",
   "/img/DSC_4876.JPG",
+  "/img/DSC_4870.JPG",
+  "/img/DSC_4865.JPG",
   "/img/DSC_4880.JPG",
   "/img/DSC_4881.JPG",
   "/img/DSC_4883.JPG",
