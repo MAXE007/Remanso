@@ -26,8 +26,19 @@ export default function Footer() {
           </a>
         </div>
       </div>
-      <div className="border-t border-espuma/10 py-5 text-center text-xs text-espuma/50">
-        © {new Date().getFullYear()} Valle Grande · Rafting en San Rafael, Mendoza
+      <div className="border-t border-espuma/10 py-5 px-6 text-center text-xs text-espuma/50 space-y-1">
+        <p>© {new Date().getFullYear()} Remanso Rafting · Valle Grande, San Rafael, Mendoza</p>
+        <p>
+          Created by{" "}
+          <a
+            href="https://maximilianoechegaray.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-espuma/70 underline underline-offset-2 hover:text-agua transition-colors"
+          >
+            Maxi Echegaray
+          </a>
+        </p>
       </div>
     </footer>
   );
