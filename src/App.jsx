@@ -1,6 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import WhatsAppButton from "./components/WhatsAppButton";
+import InstagramButton from "./components/InstagramButton";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Faq from "./pages/Faq";
@@ -17,6 +18,7 @@ export default function App() {
         <Route path="/preguntas-frecuentes" element={<Faq />} />
         <Route path="/reservar" element={<Reservar />} />
       </Routes>
+      <InstagramButton />
       <WhatsAppButton />
       <Footer />
     </div>
