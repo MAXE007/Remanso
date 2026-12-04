@@ -14,37 +14,38 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative h-[calc(100dvh-5rem)] min-h-[420px] flex items-end overflow-hidden bg-noche">
+    <section className="relative h-[calc(100dvh-5rem)] min-h-[420px] overflow-hidden bg-noche">
       {FOTOS.map((src, i) => (
         <img
           key={src}
           src={src}
-          alt="Bajando el Atuel en gomón"
+          alt="Rafting en el Río Atuel con Remanso"
           className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 motion-reduce:transition-none ${i === actual ? "opacity-100" : "opacity-0"}`}
         />
       ))}
 
-      <div className="absolute inset-0 bg-gradient-to-t from-noche/85 via-noche/20 to-transparent" />
+      <div className="absolute inset-x-0 top-0 h-[45%] bg-gradient-to-b from-noche/80 via-noche/30 to-transparent" />
+      <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-noche/50 to-transparent" />
 
-      <div className="relative z-10 max-w-3xl mx-auto w-full px-6 pb-16 text-espuma">
-        <p className="text-sm uppercase tracking-wide text-espuma/80 mb-3">Valle Grande · Río Atuel · San Rafael</p>
-        <h1 className="font-display text-5xl md:text-7xl font-semibold leading-[0.95]">
-          Viví rafting con ReManso
+      <div className="relative z-10 max-w-5xl mx-auto px-6 pt-8 md:pt-10 text-espuma">
+        <p className="text-xs md:text-sm uppercase tracking-wide text-espuma/80 mb-2">Valle Grande · Río Atuel · San Rafael</p>
+        <h1 className="font-display text-3xl md:text-6xl font-semibold leading-[1.05]">
+          Viví rafting con <span className="text-agua">ReManso</span>
         </h1>
-        <p className="mt-6 text-lg max-w-md text-espuma/90">
-          Todo río tiene su ReManso, pero la aventura comienza cuando lo dejas atrás
+        <p className="mt-3 text-sm md:text-lg max-w-xl text-espuma/90">
+          Todo río tiene su ReManso, pero la aventura comienza cuando lo dejas atrás.
         </p>
+      </div>
 
-        <div className="mt-8 flex gap-2">
-          {FOTOS.map((src, i) => (
-            <button
-              key={src}
-              onClick={() => setActual(i)}
-              aria-label={`Ver foto ${i + 1}`}
-              className={`h-1 rounded-full transition-all ${i === actual ? "w-8 bg-espuma" : "w-4 bg-espuma/40"}`}
-            />
-          ))}
-        </div>
+      <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+        {FOTOS.map((src, i) => (
+          <button
+            key={src}
+            onClick={() => setActual(i)}
+            aria-label={`Ver foto ${i + 1}`}
+            className={`h-1 rounded-full transition-all ${i === actual ? "w-8 bg-espuma" : "w-4 bg-espuma/50"}`}
+          />
+        ))}
       </div>
     </section>
   );
